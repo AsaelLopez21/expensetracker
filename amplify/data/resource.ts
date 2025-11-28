@@ -9,4 +9,3 @@ export const data = defineData({
   schema,
   authorizationModes: { defaultAuthorizationMode: "userPool" },
 });
-2

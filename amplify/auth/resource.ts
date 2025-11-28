@@ -3,9 +3,9 @@ export const auth = defineAuth({
   loginWith: {
     email: {
       verificationEmailStyle: "CODE",
-      verificationEmailSubject: "Welcome to the ExpenseTracker!",
+      verificationEmailSubject: "Bienvenido a ExpenseTracker!",
       verificationEmailBody: (createCode) =>
-        `Use this code to confirm your account: ${createCode()}`,
+        `Confirma tu cuenta usando este código: ${createCode()}`,
     },
   },
 });

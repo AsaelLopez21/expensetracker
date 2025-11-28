@@ -51,14 +51,22 @@ export default function App() {
           direction="column"
           width="70%"
           margin="0 auto"
+          backgroundColor="#f4f4f9"
+          padding="2rem"
+          borderRadius="10px"
         >
-          <Heading level={1}>Expense Tracker</Heading>
+          <Heading level={1} color="#5a67d8">
+            Expense Tracker
+          </Heading>
           <View as="form" margin="3rem 0" onSubmit={createExpense}>
             <Flex
               direction="column"
               justifyContent="center"
               gap="2rem"
               padding="2rem"
+              backgroundColor="#ffffff"
+              borderRadius="8px"
+              boxShadow="0 4px 6px rgba(0, 0, 0, 0.1)"
             >
               <TextField
                 name="name"
@@ -67,6 +75,9 @@ export default function App() {
                 labelHidden
                 variation="quiet"
                 required
+                borderColor="#5a67d8"
+                backgroundColor="#f7fafc"
+                borderRadius="8px"
               />
               <TextField
                 name="amount"
@@ -76,14 +87,25 @@ export default function App() {
                 labelHidden
                 variation="quiet"
                 required
+                borderColor="#5a67d8"
+                backgroundColor="#f7fafc"
+                borderRadius="8px"
               />
-              <Button type="submit" variation="primary">
+              <Button
+                type="submit"
+                variation="primary"
+                backgroundColor="#48bb78"
+                borderRadius="8px"
+                padding="0.75rem 1.5rem"
+              >
                 Create Expense
               </Button>
             </Flex>
           </View>
           <Divider />
-          <Heading level={2}>Expenses</Heading>
+          <Heading level={2} color="#2b6cb0">
+            Expenses
+          </Heading>
           <Grid
             margin="3rem 0"
             autoFlow="column"
@@ -98,25 +120,36 @@ export default function App() {
                 justifyContent="center"
                 alignItems="center"
                 gap="2rem"
-                border="1px solid #ccc"
+                border="1px solid #e2e8f0"
                 padding="2rem"
-                borderRadius="5%"
+                borderRadius="8px"
                 className="box"
+                backgroundColor="#ffffff"
+                boxShadow="0 4px 6px rgba(0, 0, 0, 0.05)"
               >
                 <View>
-                  <Heading level="3">{expense.name}</Heading>
+                  <Heading level="3" color="#4a5568">
+                    {expense.name}
+                  </Heading>
                 </View>
-                <Text fontStyle="italic">${expense.amount}</Text>
+                <Text fontStyle="italic" color="#2d3748">
+                  ${expense.amount}
+                </Text>
                 <Button
                   variation="destructive"
                   onClick={() => deleteExpense(expense)}
+                  backgroundColor="#e53e3e"
+                  borderRadius="8px"
+                  padding="0.75rem 1.5rem"
                 >
-                  Delete note
+                  Delete
                 </Button>
               </Flex>
             ))}
           </Grid>
-          <Button onClick={signOut}>Sign Out</Button>
+          <Button onClick={signOut} backgroundColor="#e2e8f0" borderRadius="8px">
+            Sign Out
+          </Button>
         </Flex>
       )}
     </Authenticator>
